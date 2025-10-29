@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aman Raj | Software Developer Portfolio</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Inter Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <!-- Load Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!-- Load AOS (Animate On Scroll) -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <style>
+        /* Custom styles for the dark theme */
+        :root {
+            --accent-color: #06b6d4; /* Tailwind cyan-500 */
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #000000; /* Pure Black */
+            color: #e5e5e5; /* Near-white text */
+        }
+        .section-title {
+            position: relative;
+            display: inline-block;
+            font-size: 2.25rem;
+            font-weight: 700;
+            color: var(--accent-color);
+            padding-bottom: 0.5rem;
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 50%;
+            height: 4px;
+            background-color: #38bdf8; /* Tailwind sky-400 */
+            border-radius: 9999px;
+        }
+        .typing-cursor {
+            border-right: 2px solid #fff;
+            animation: blink 0.75s step-end infinite;
+        }
+        @keyframes blink {
+            from, to { border-color: transparent }
+            50% { border-color: #fff }
+        }
+        .card-glow:hover {
+            box-shadow: 0 0 15px 0 var(--accent-color);
+            transform: translateY(-4px);
+        }
+        /* Mobile adjustment for padding */
+        .container {
+            padding-left: 1rem;
+            padding-right: 1rem;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Navbar -->
+    <nav class="sticky top-0 z-50 bg-black/80 backdrop-blur-sm shadow-xl shadow-cyan-900/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <a href="#hero" class="text-xl font-bold text-cyan-400">Aman Raj <span class="text-white">Portfolio</span></a>
+                <div class="hidden sm:ml-6 sm:flex sm:space-x-8">
+                    <a href="#skills" class="text-gray-300 hover:text-cyan-400 px-3 py-2 text-sm font-medium transition-colors">Skills</a>
+                    <a href="#experience" class="text-gray-300 hover:text-cyan-400 px-3 py-2 text-sm font-medium transition-colors">Experience</a>
+                    <a href="#projects" class="text-gray-300 hover:text-cyan-400 px-3 py-2 text-sm font-medium transition-colors">Projects</a>
+                    <a href="#education" class="text-gray-300 hover:text-cyan-400 px-3 py-2 text-sm font-medium transition-colors">Education</a>
+                    <a href="#contact" class="text-gray-300 hover:text-cyan-400 px-3 py-2 text-sm font-medium transition-colors">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-7xl mx-auto pt-8 pb-16">
+
+        <!-- 1. Hero Section -->
+        <section id="hero" class="min-h-[80vh] flex items-center container mx-auto py-16">
+            <div class="lg:w-3/4">
+                <div data-aos="fade-down" data-aos-duration="1000">
+                    <p class="text-xl text-gray-400 font-medium mb-2">Hello, I'm a...</p>
+                    <h1 class="text-6xl sm:text-7xl lg:text-8xl font-extrabold text-cyan-400 mb-6 tracking-tight">
+                        Aman Raj
+                    </h1>
+                </div>
+                <h2 id="typing-text" class="text-3xl sm:text-4xl font-semibold text-white mb-8 min-h-[50px]" data-aos="fade-left" data-aos-delay="500">
+                    <!-- Typing text will appear here -->
+                </h2>
+                <p class="text-gray-400 text-lg leading-relaxed lg:w-3/4" data-aos="fade-up" data-aos-delay="700">
+                    Detail-oriented software developer with a Master’s in Computer Applications, specializing in **Django/Python web application development**. Proven expertise in building efficient **Patient Management Systems** with a strong focus on data validation, user authentication, and performance optimization.
+                </p>
+                <div class="mt-8 space-x-4" data-aos="fade-up" data-aos-delay="1000">
+                    <a href="#experience" class="inline-block px-8 py-3 bg-cyan-600 text-black font-semibold rounded-full hover:bg-cyan-500 transition-transform duration-300 hover:scale-105 shadow-lg shadow-cyan-500/50">View Work</a>
+                    <a href="mailto:ar.amanraj01@gmail.com" class="inline-block px-8 py-3 border border-cyan-400 text-cyan-400 font-semibold rounded-full hover:bg-cyan-900 transition-colors">Contact Me</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Technical Skills -->
+        <div class="border-t border-cyan-900/50 my-12"></div>
+        <section id="skills" class="container mx-auto py-12">
+            <h2 class="section-title mb-10" data-aos="fade-right">Technical Skills</h2>
+            
+            <!-- Programming Languages & Frameworks -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div data-aos="fade-up" class="bg-[#111827] p-6 rounded-xl shadow-2xl transition-all card-glow">
+                    <h3 class="text-xl font-bold text-cyan-400 mb-4 flex items-center"><i class="fas fa-code mr-3"></i> Core Development</h3>
+                    <div class="space-y-4">
+                        <div class="skill-bar" data-skill="Python (Django/DRF)" data-level="90"></div>
+                        <div class="skill-bar" data-skill="Java (Spring/Hibernate)" data-level="75"></div>
+                        <div class="skill-bar" data-skill="JavaScript / jQuery / AJAX" data-level="80"></div>
+                        <div class="skill-bar" data-skill="SQL Server / MySQL / Postgres" data-level="85"></div>
+                    </div>
+                </div>
+
+                <!-- Web Technologies & Frontend -->
+                <div data-aos="fade-up" data-aos-delay="200" class="bg-[#111827] p-6 rounded-xl shadow-2xl transition-all card-glow">
+                    <h3 class="text-xl font-bold text-cyan-400 mb-4 flex items-center"><i class="fas fa-desktop mr-3"></i> Web & Frontend</h3>
+                    <ul class="list-disc list-inside space-y-2 text-gray-300">
+                        <li>HTML5 & CSS3</li>
+                        <li>Bootstrap (Responsive Design)</li>
+                        <li>AJAX for Asynchronous Loading</li>
+                        <li>Chart.js (Data Visualization)</li>
+                    </ul>
+                </div>
+
+                <!-- Soft Skills -->
+                <div data-aos="fade-up" data-aos-delay="400" class="bg-[#111827] p-6 rounded-xl shadow-2xl transition-all card-glow">
+                    <h3 class="text-xl font-bold text-cyan-400 mb-4 flex items-center"><i class="fas fa-user-tie mr-3"></i> Soft Skills</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-cyan-800/40 text-cyan-300 text-xs font-semibold px-3 py-1 rounded-full">Communication</span>
+                        <span class="bg-cyan-800/40 text-cyan-300 text-xs font-semibold px-3 py-1 rounded-full">Collaboration</span>
+                        <span class="bg-cyan-800/40 text-cyan-300 text-xs font-semibold px-3 py-1 rounded-full">Problem-Solving</span>
+                        <span class="bg-cyan-800/40 text-cyan-300 text-xs font-semibold px-3 py-1 rounded-full">Adaptability</span>
+                        <span class="bg-cyan-800/40 text-cyan-300 text-xs font-semibold px-3 py-1 rounded-full">Continuous Learning</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Experience -->
+        <div class="border-t border-cyan-900/50 my-12"></div>
+        <section id="experience" class="container mx-auto py-12">
+            <h2 class="section-title mb-10" data-aos="fade-right">Professional Experience</h2>
+
+            <div class="space-y-8 relative">
+                <!-- Timeline Line -->
+                <div class="hidden md:block absolute left-4 lg:left-1/2 w-0.5 h-full bg-cyan-900 transform -translate-x-1/2"></div>
+                
+                <!-- Job 1: Cytecare Hospital -->
+                <div class="relative flex justify-between md:items-center w-full md:left-0 md:flex-row-reverse">
+                    <div class="md:w-5/12 bg-[#0a0a0a] p-6 rounded-xl shadow-2xl border border-cyan-800/50 transition-all card-glow" data-aos="fade-left" data-aos-delay="200">
+                        <div class="flex justify-between items-center mb-2">
+                            <h3 class="text-xl font-semibold text-white">Associate in Information Technology</h3>
+                            <span class="text-sm font-medium text-cyan-400">Dec 2024 – Present</span>
+                        </div>
+                        <p class="text-lg text-cyan-300 mb-3">Cytecare Hospital</p>
+                        <ul class="list-disc ml-5 text-gray-400 space-y-2">
+                            <li>Developed and maintained internal hospital web applications using **Python (Django), HTML, CSS, JavaScript, and AJAX** to enhance HIS operations.</li>
+                            <li>Implemented **AJAX for asynchronous data loading**, significantly improving application performance and user experience.</li>
+                            <li>Provided application and IT support for the existing HIS, troubleshooting errors, and coordinating vendor escalations.</li>
+                            <li>Collaborated with clinical, administrative, and IT teams to understand requirements and deliver user-friendly solutions.</li>
+                        </ul>
+                    </div>
+                    <!-- Timeline dot -->
+                    <div class="md:absolute md:left-1/2 md:top-1/2 md:-translate-x-1/2 md:-translate-y-1/2 w-4 h-4 rounded-full bg-cyan-500 ring-4 ring-cyan-800 z-10 hidden md:block"></div>
+                </div>
+
+                <!-- Job 2: Octanet Services Pvt Ltd -->
+                <div class="relative flex justify-between md:items-center w-full md:left-0 md:flex-row">
+                    <div class="md:w-5/12 bg-[#0a0a0a] p-6 rounded-xl shadow-2xl border border-cyan-800/50 transition-all card-glow" data-aos="fade-right" data-aos-delay="200">
+                        <div class="flex justify-between items-center mb-2">
+                            <h3 class="text-xl font-semibold text-white">Java Developer Intern</h3>
+                            <span class="text-sm font-medium text-cyan-400">Octanet Services Pvt Ltd</span>
+                        </div>
+                        <ul class="list-disc ml-5 text-gray-400 space-y-2">
+                            <li>Developed and maintained **Java applications** using Spring and Hibernate frameworks.</li>
+                            <li>Actively contributed to **Agile sprints**, including planning, implementation, and retrospectives.</li>
+                            <li>Debugged and resolved code issues to enhance application performance.</li>
+                            <li>Conducted code reviews to maintain coding standards and collaborate on new features.</li>
+                        </ul>
+                    </div>
+                    <!-- Timeline dot -->
+                    <div class="md:absolute md:left-1/2 md:top-1/2 md:-translate-x-1/2 md:-translate-y-1/2 w-4 h-4 rounded-full bg-cyan-500 ring-4 ring-cyan-800 z-10 hidden md:block"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Projects -->
+        <div class="border-t border-cyan-900/50 my-12"></div>
+        <section id="projects" class="container mx-auto py-12">
+            <h2 class="section-title mb-10" data-aos="fade-right">Personal Projects</h2>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Project 1: COVID-19 Vaccination Progress Analysis -->
+                <div class="bg-[#111827] p-6 rounded-xl shadow-2xl border border-cyan-800/50 transition-all card-glow" data-aos="zoom-in">
+                    <h3 class="text-2xl font-bold text-cyan-400 mb-3 flex items-center"><i class="fas fa-chart-line mr-3"></i> COVID-19 Vaccination Progress Analysis</h3>
+                    <p class="text-gray-300 mb-4">Led a data analytics project that provided crucial insights for public health interventions and policy decisions.</p>
+                    <ul class="list-disc ml-5 text-gray-400 space-y-1 mb-4">
+                        <li>Utilized **Anaconda Jupyter Notebook & Python** for data extraction and analysis.</li>
+                        <li>Extracted valuable insights to inform policy-making and optimize resource allocation.</li>
+                    </ul>
+                    <a href="#" class="text-sm text-cyan-400 hover:text-cyan-300 font-semibold inline-flex items-center">
+                        View Code <i class="fas fa-external-link-alt ml-2 text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Certification Section Placeholder for two column layout -->
+                <div class="bg-[#111827] p-6 rounded-xl shadow-2xl border border-cyan-800/50 transition-all card-glow" data-aos="zoom-in" data-aos-delay="200">
+                    <h3 class="text-2xl font-bold text-cyan-400 mb-3 flex items-center"><i class="fas fa-certificate mr-3"></i> Certifications</h3>
+                    <div class="space-y-3">
+                        <div class="flex items-center text-gray-300"><i class="fas fa-database text-cyan-500 mr-3"></i> MySQL Basics</div>
+                        <div class="flex items-center text-gray-300"><i class="fas fa-cubes text-cyan-500 mr-3"></i> Big Data Computing</div>
+                        <div class="flex items-center text-gray-300"><i class="fas fa-shield-alt text-cyan-500 mr-3"></i> Network Security</div>
+                    </div>
+                    
+                    <h3 class="text-xl font-bold text-cyan-400 mt-6 mb-3 flex items-center"><i class="fas fa-globe mr-3"></i> Languages</h3>
+                    <div class="space-y-1 text-gray-300">
+                        <p>Hindi – Native/Bilingual Proficiency</p>
+                        <p>English – Full Professional Proficiency</p>
+                        <p>German – Beginner</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Education -->
+        <div class="border-t border-cyan-900/50 my-12"></div>
+        <section id="education" class="container mx-auto py-12">
+            <h2 class="section-title mb-10" data-aos="fade-right">Education</h2>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- MCA -->
+                <div class="bg-[#111827] p-6 rounded-xl shadow-2xl border-l-4 border-cyan-500" data-aos="fade-up">
+                    <h3 class="text-xl font-bold text-white">Master of Computer Applications (MCA)</h3>
+                    <p class="text-cyan-400 my-1">Visvesvaraya Technological University, Bangalore</p>
+                    <p class="text-gray-400 text-sm">Jan 2023 – Oct 2024 | Grade: 80.00%</p>
+                </div>
+
+                <!-- BCA -->
+                <div class="bg-[#111827] p-6 rounded-xl shadow-2xl border-l-4 border-cyan-500" data-aos="fade-up" data-aos-delay="200">
+                    <h3 class="text-xl font-bold text-white">Bachelor of Computer Applications (BCA)</h3>
+                    <p class="text-cyan-400 my-1">Indira Gandhi National Open University, Delhi</p>
+                    <p class="text-gray-400 text-sm">Dec 2018 – Jan 2022 | Grade: 66.43%</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Contact & Footer -->
+        <div class="border-t border-cyan-900/50 my-12"></div>
+        <section id="contact" class="container mx-auto py-12 text-center">
+            <h2 class="section-title mx-auto mb-8" data-aos="fade-up">Let's Connect</h2>
+            <p class="text-gray-400 mb-8" data-aos="fade-up" data-aos-delay="200">
+                I'm always looking for opportunities to build innovative, efficient software. Reach out for development roles or collaboration.
+            </p>
+            
+            <div class="flex flex-wrap justify-center gap-6" data-aos="fade-up" data-aos-delay="400">
+                <a href="mailto:ar.amanraj01@gmail.com" class="p-4 bg-cyan-700/50 rounded-full text-cyan-300 hover:bg-cyan-600 transition-colors shadow-lg shadow-cyan-800/50">
+                    <i class="fas fa-envelope fa-2x"></i>
+                </a>
+                <a href="tel:+919097972453" class="p-4 bg-cyan-700/50 rounded-full text-cyan-300 hover:bg-cyan-600 transition-colors shadow-lg shadow-cyan-800/50">
+                    <i class="fas fa-phone fa-2x"></i>
+                </a>
+                <!-- Placeholder for LinkedIn/GitHub -->
+                <a href="#" class="p-4 bg-gray-800/50 rounded-full text-gray-300 hover:bg-gray-700 transition-colors">
+                    <i class="fab fa-linkedin-in fa-2x"></i>
+                </a>
+                <a href="#" class="p-4 bg-gray-800/50 rounded-full text-gray-300 hover:bg-gray-700 transition-colors">
+                    <i class="fab fa-github fa-2x"></i>
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="text-center py-6 border-t border-cyan-900/50 text-gray-500 text-sm">
+        <p>Aman Raj | Developed with 🖤 and <span class="text-cyan-400">Code</span></p>
+        <p class="mt-1">Interests: Ethical Hacking & Software Development</p>
+    </footer>
+
+    <!-- Load AOS Script -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', (event) => {
+            // 1. Initialize AOS (Animate On Scroll)
+            AOS.init({
+                duration: 1200, // Duration of animation
+                once: true,      // Whether animation should happen only once
+            });
+
+            // 2. Typing Effect Script
+            const titles = [
+                "Detail-Oriented Software Developer", 
+                "Django/Python Specialist", 
+                "Web Application Enthusiast"
+            ];
+            const typingTextElement = document.getElementById('typing-text');
+            let titleIndex = 0;
+            let charIndex = 0;
+            let isDeleting = false;
+
+            function type() {
+                const currentTitle = titles[titleIndex];
+                if (!isDeleting) {
+                    typingTextElement.innerHTML = currentTitle.substring(0, charIndex) + '<span class="typing-cursor"></span>';
+                    charIndex++;
+                    if (charIndex > currentTitle.length) {
+                        isDeleting = true;
+                        // Pause before starting to delete
+                        setTimeout(type, 1500); 
+                        return;
+                    }
+                } else {
+                    typingTextElement.innerHTML = currentTitle.substring(0, charIndex) + '<span class="typing-cursor"></span>';
+                    charIndex--;
+                    if (charIndex < 0) {
+                        isDeleting = false;
+                        titleIndex = (titleIndex + 1) % titles.length;
+                        // Pause before starting next title
+                        setTimeout(type, 500); 
+                        return;
+                    }
+                }
+
+                const speed = isDeleting ? 50 : 100;
+                setTimeout(type, speed);
+            }
+
+            type(); // Start the typing effect
+
+            // 3. Skill Bar Generation
+            const skillBars = document.querySelectorAll('.skill-bar');
+            skillBars.forEach(bar => {
+                const skillName = bar.getAttribute('data-skill');
+                const level = parseInt(bar.getAttribute('data-level'));
+                
+                // HTML structure for the skill bar
+                bar.innerHTML = `
+                    <div class="flex justify-between mb-1">
+                        <span class="text-sm font-medium text-gray-300">${skillName}</span>
+                        <span class="text-sm font-medium text-cyan-400">${level}%</span>
+                    </div>
+                    <div class="w-full bg-gray-800 rounded-full h-2.5">
+                        <div class="bg-cyan-500 h-2.5 rounded-full" 
+                             style="width: 0%" 
+                             data-target-width="${level}">
+                        </div>
+                    </div>
+                `;
+            });
+            
+            // 4. Skill Bar Animation (Triggered by AOS scroll)
+            function animateSkillBars() {
+                skillBars.forEach(bar => {
+                    const progressBar = bar.querySelector('[data-target-width]');
+                    const targetWidth = progressBar.getAttribute('data-target-width');
+                    
+                    // Animate the width property
+                    progressBar.style.transition = 'width 2s ease-out';
+                    progressBar.style.width = `${targetWidth}%`;
+                });
+            }
+
+            // Observe the skills section and trigger animation when visible
+            const skillsSection = document.getElementById('skills');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        animateSkillBars();
+                        observer.unobserve(entry.target); // Stop observing after animation runs once
+                    }
+                });
+            }, {
+                rootMargin: '0px',
+                threshold: 0.1 // Trigger when 10% of the section is visible
+            });
+
+            if (skillsSection) {
+                observer.observe(skillsSection);
+            }
+        });
+    </script>
+
+</body>
+</html>
